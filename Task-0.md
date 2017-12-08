@@ -1,6 +1,6 @@
-We believe you are ready with Android Studio/Xcode plus Git to begin with App Development.
-
 This is Task 0: Getting Started
+
+We believe you are ready with Android Studio/Xcode plus Git to begin with App Development.
 
 ## Android:
 
@@ -19,18 +19,16 @@ If your phone is not detected by Android Studio, try to install its drivers in y
 
 4. Run the application, and select your device. If your application runs without problems, this means that you have successfully completed your task.
 
-For any doubts/issues contact your mentors
+For any doubts/ issues contact your mentors
 
 
-References:
+**References**:
 
-Creating an Android Project: 
-https://developer.android.com/training/basics/firstapp/creating-project.html
+* Building your first App: https://developer.android.com/training/basics/firstapp/index.html
 
-Running your Application: 
-https://developer.android.com/training/basics/firstapp/running-app.html        
-Setting up Emulator: 
-https://developer.android.com/studio/run/emulator.html
+* Setting up Emulator: https://developer.android.com/studio/run/emulator.html
+
+***
 
 ## iOS
 Create a basic 'Hello World' application in Xcode with the following features:
