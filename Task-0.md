@@ -36,9 +36,14 @@ For any doubts/ issues contact your mentors
 ## iOS
 Create a basic 'Hello World' application in Xcode with the following features:
 
-1. App name should be 'Task One'. Organisation Identifier needs to be your name. 
+1. Make a new Xcode project. Select Single View Application.
 
-2. Add a button on the main storyboard from the object library
+     * Product name: Hello world
+     * Organization name: Your name
+     * Organization Identifier: 'com.yourname' 
+     * Language: Swift
+
+2. Add a button on the main storyboard from the object library. Name the button 'Click me'.
 
 3. The app should print 'Hello World' to the console when the button is pressed. (Hint: use a label)
 
