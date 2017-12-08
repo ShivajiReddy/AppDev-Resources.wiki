@@ -10,6 +10,6 @@ Some Useful links:
 
 Submission process: 
 * All the mails should be sent to appdev@iecsemanipal.com, whenever you're asked to do so
-* Subject of the mail should be Yourname_platform(Android/iOS)_task0
+* Subject of the mail should be Yourname_platform(Android/iOS)_task#
 
 
