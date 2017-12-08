@@ -44,4 +44,8 @@ Create a basic 'Hello World' application in Xcode with the following features:
 
 4. If you have an iPhone, you can sideload the app onto your phone using the tutorial linked below. If you don’t have an iPhone, the in built Xcode simulator is more than sufficient to test your apps effectively.
 
+Resources:
+
 Sideloading tutorial: http://osxdaily.com/2016/01/12/howto-sideload-apps-iphone-ipad-xcode/
+
+Connecting UI to Code: https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/ConnectTheUIToCode.html
