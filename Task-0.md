@@ -14,7 +14,8 @@ Create a 'Hello World' app in Android Studio with the following details:
 
 2. Select an Empty Activity, and keep the remaining values default. (We will explain what all of it means, sometime later.)
 
-3. Connect your Android device to your computer with Developer Options + USB Debugging enabled, if you have one. Else be ready with an emulator. (Refer to the link provided)
+3. Connect your Android device to your computer with Developer Options + USB Debugging enabled, if you have one. Else be ready with an emulator. (Refer to the link provided)  
+You can check that your phone is connected by runnning `adb devices` and seeing if your phone is listed.
 If your phone is not detected by Android Studio, try to install its drivers in your system. If you have trouble using an AVD(Android Virtual Device), then PM any one of us.
 
 4. Run the application, and select your device. If your application runs without problems, this means that you have successfully completed your task.
