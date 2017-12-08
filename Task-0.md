@@ -12,7 +12,7 @@ Create a 'Hello World' app in Android Studio with the following details:
 
      * Company Domain: 'com.yourname' (Same for all tasks)
 
-2. Select an Empty Activity, and keep the remaining values default. (We will explain what all of it means, sometime later.)
+2. Select an Empty Activity, and keep the remaining values default. (We will explain what all of it means, sometime later).
 
 3. Connect your Android device to your computer with Developer Options + USB Debugging enabled, if you have one. Else be ready with an emulator. (Refer to the link provided)  
 You can check that your phone is connected by typing `adb devices` in your terminal and seeing if your phone is listed.
