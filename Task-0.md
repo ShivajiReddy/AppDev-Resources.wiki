@@ -29,6 +29,8 @@ For any doubts/ issues contact your mentors
 
 * Setting up Emulator: https://developer.android.com/studio/run/emulator.html
 
+* Universal ADB Drivers(Windows): https://adb.clockworkmod.com/
+
 ***
 
 ## iOS
