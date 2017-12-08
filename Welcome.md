@@ -6,6 +6,7 @@ Some Useful links:
 
 1. If you have any problem with your Android Studio: https://developer.android.com/studio/intro/index.html
 2. Official Developers site: https://developer.android.com/develop/index.html
+3. iOS: https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/
 
 
 Submission Process:
