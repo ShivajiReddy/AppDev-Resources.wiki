@@ -51,7 +51,7 @@ Create a basic 'Hello World' application in Xcode with the following features:
 
 For any doubts, PM your mentor
 
-Resources:
+**Resources:**
 
 Sideloading tutorial: http://osxdaily.com/2016/01/12/howto-sideload-apps-iphone-ipad-xcode/
 
