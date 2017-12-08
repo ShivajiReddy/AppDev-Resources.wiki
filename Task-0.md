@@ -1,1 +1,46 @@
-Task 0
+We believe you are ready with Android Studio/Xcode plus Git to begin with App Development.
+
+This is Task 0: Getting Started
+
+## Android:
+
+Create a 'Hello World' app in Android Studio with the following details:
+
+1. Make a new Android Studio project. 
+
+     * Application Name: Hello world
+
+     * Company Domain: 'com.yourname' (Same for all tasks)
+
+2. Select an Empty Activity, and keep the remaining values default. (We will explain what all of it means, sometime later.)
+
+3. Connect your Android device to your computer with Developer Options + USB Debugging enabled, if you have one. Else be ready with an emulator. (Refer to the link provided)
+If your phone is not detected by Android Studio, try to install its drivers in your system. If you have trouble using an AVD, then PM any one of us.
+
+4. Run the application, and select your device. If your application runs without problems, this means that you have successfully completed your task.
+
+For any doubts/issues contact your mentors
+
+
+References:
+
+Creating an Android Project: 
+https://developer.android.com/training/basics/firstapp/creating-project.html
+
+Running your Application: 
+https://developer.android.com/training/basics/firstapp/running-app.html        
+Setting up Emulator: 
+https://developer.android.com/studio/run/emulator.html
+
+## iOS
+Create a basic 'Hello World' application in Xcode with the following features:
+
+1. App name should be 'Task One'. Organisation Identifier needs to be your name. 
+
+2. Add a button on the main storyboard from the object library
+
+3. The app should print 'Hello World' to the console when the button is pressed. (Hint: use a label)
+
+4. If you have an iPhone, you can sideload the app onto your phone using the tutorial linked below. If you don’t have an iPhone, the in built Xcode simulator is more than sufficient to test your apps effectively.
+
+Sideloading tutorial: http://osxdaily.com/2016/01/12/howto-sideload-apps-iphone-ipad-xcode/
