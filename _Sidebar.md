@@ -2,3 +2,5 @@
 * [Welcome](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Welcome)
 # Task 0
 * [Making a Hello world App](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-0)
+# Task 1
+* [Uploading Projects](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-1)
