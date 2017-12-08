@@ -53,6 +53,6 @@ For any doubts, PM your mentor
 
 **Resources:**
 
-Sideloading tutorial: http://osxdaily.com/2016/01/12/howto-sideload-apps-iphone-ipad-xcode/
+* Sideloading tutorial: http://osxdaily.com/2016/01/12/howto-sideload-apps-iphone-ipad-xcode/
 
-Connecting UI to Code: https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/ConnectTheUIToCode.html
+* Connecting UI to Code: https://developer.apple.com/library/content/referencelibrary/GettingStarted/DevelopiOSAppsSwift/ConnectTheUIToCode.html
