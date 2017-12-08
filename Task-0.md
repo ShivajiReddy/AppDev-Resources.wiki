@@ -47,7 +47,7 @@ Create a basic 'Hello World' application in Xcode with the following features:
 
 3. The app should print 'Hello World' to the console when the button is pressed. (Hint: use a label)
 
-4. If you have an iPhone, you can sideload the app onto your phone using the tutorial linked below. If you don’t have an iPhone, the in built Xcode simulator is more than sufficient to test your apps effectively.
+4. If you have an iPhone, you can sideload the app onto your phone using the tutorial linked below. If you don’t have an iPhone, the in built Xcode iPhone simulator is more than sufficient to test your apps effectively.
 
 For any doubts, PM your mentor
 
