@@ -45,7 +45,7 @@ Create a basic 'Hello World' application in Xcode with the following features:
 
 2. Add a button on the main storyboard from the object library. Name the button 'Click me'.
 
-3. The app should print 'Hello World' to the console when the button is pressed. (Hint: use a label)
+3. The app should print 'Hello World' on the screen when the button is pressed. (Hint: use a label)
 
 4. If you have an iPhone, you can sideload the app onto your phone using the tutorial linked below. If you don’t have an iPhone, the in built Xcode iPhone simulator is more than sufficient to test your apps effectively.
 
