@@ -12,9 +12,9 @@ All of these folders and files should be committed to the repository. For this, 
 
 2. Create a Github repository. Push the contents of your local repository from Task 0 into this repository.
 
-Refer to the PDFs provided to complete the task.
+Refer to the [PDFs](https://github.com/ShivajiReddy/AppDev-Resources) provided to complete the task.
 
-Submission:
+### Submission:
 After completion, send a mail to appdev@iecsemanipal.com including
 1. A screenshot of the terminal/Git bash window to confirm completion of task. Showing the Git log is a must.
 2. The link of the created Github repository 
