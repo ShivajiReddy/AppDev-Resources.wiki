@@ -1,7 +1,4 @@
-Coming Soon!
-
-Task 1: Git and GitHub
-Same for Android and iOS
+### Task 1: Git and GitHub
 
 1. Create a Git repository for Task 0,  add and commit the entire project into a repository using terminal or Git Bash. This includes all contents of the project folder, which you named 'Task Zero'. Make sure you initialise the repository INSIDE the project folder.
 
