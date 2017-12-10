@@ -6,4 +6,4 @@
 * [Uploading Projects](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-1)
 # Task 2
 * [Stone-paper-scissor app (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(iOS))
-* [Modifying Hello World App(Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(Android))
+* [Hello World with a button (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(Android))
