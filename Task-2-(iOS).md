@@ -26,3 +26,5 @@ Refer Stack Overflow, Apple Developer Documentation for functionalities you want
 If you still face problems, PM your mentor.
 
 **DEADLINE :** 12th Dec, 11:59 PM
+
+**Submission :** Mail the github link of the project along with screenshots of the running app. Subject of the mail should be yourName_iOS_Task2.
