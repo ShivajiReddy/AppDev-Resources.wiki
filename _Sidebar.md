@@ -6,4 +6,4 @@
 * [Uploading Projects](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-1)
 # Task 2
 * [Stone-paper-scissor app (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(iOS))
-* [Android Task 2](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(Android))
+* [Simple app with button (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(Android))
