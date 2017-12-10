@@ -11,10 +11,10 @@ Create an Xcode project (Single View Application) named ‘Task 2’ with the fo
 
 **Example:**
 
-User picks stone.
-Computer generates paper.
-Label displays ‘Computer wins'.
-Computer's score is incremented by 1.
+* User picks stone.
+* Computer generates paper.
+* Label displays ‘Computer wins'.
+* Computer's score is incremented by 1.
 
 **Resources:**
 
