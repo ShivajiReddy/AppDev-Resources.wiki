@@ -4,3 +4,5 @@
 * [Making a Hello world App](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-0)
 # Task 1
 * [Uploading Projects](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-1)
+# Task 2
+* [Stone Paper Scissor]
