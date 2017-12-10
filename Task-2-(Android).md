@@ -10,14 +10,16 @@
 
 4. Use the TextView UI element for the text. 
 
-Use appropriate xml tags to set the id, width, height, text, etc. of elements.
+Use appropriate `XML` tags to set the id, width, height, text, etc. of elements.
 
 Use Java code to handle the button click event and for changing the text.
 
-**Remember: Google and Stack Overflow are your go to people from now on.**
+### Remember: 
+* Google and Stack Overflow are your go to people from now on.
 
-Should you face a problem later, PM your mentor or any of the other mentors.
+* Should you face a problem later, PM your mentor or any of the other mentors.
 
+### Submission:
 Mail the github link of your project, along with screenshots of the running app, at appdev@iecsemanipal.com to complete the task.
 
 ### Resources:
