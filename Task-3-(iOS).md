@@ -5,10 +5,9 @@ Linked Below is an introductory tutorial for auto layout. Complete this tutorial
 
 https://www.raywenderlich.com/160527/auto-layout-tutorial-ios-11-getting-started
 
-Once you are done with the tutorial, **your task is to implement these concepts of auto layout into the previous application that you designed i.e. the stone, paper, scissor app so that the app looks good in all screen sizes and device orientation.**
+Once you are done with the tutorial, **your task is to implement these concepts of auto layout into the previous application that you built i.e. the stone, paper, scissor app so that the app looks good in all screen sizes and device orientation.**
 
-**Deadline**
-15th Dec, 11:59 PM
+**DEADLINE:** 15th Dec, 11:59 PM
 
 **Submission:**
 * Upload the tutorial project to a GitHub repository. Update the version of your stone, paper, scissor app in your GitHub repository to the one containing auto layout. 
