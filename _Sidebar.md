@@ -7,3 +7,5 @@
 # Task 2
 * [Stone-paper-scissor app (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(iOS))
 * [Hello World with a button (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(Android))
+# Task 3
+* [Learning Auto Layout (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-3-(iOS))
