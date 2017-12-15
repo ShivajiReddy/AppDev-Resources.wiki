@@ -9,4 +9,4 @@
 * [Hello World with a button (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-2-(Android))
 # Task 3
 * [Learning Auto Layout (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-3-(iOS))
-* [Linking Activities (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-3-(Android))
+* [Linking Activities (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-3---Android)
