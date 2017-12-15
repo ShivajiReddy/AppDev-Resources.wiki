@@ -1,13 +1,13 @@
 ### Task 3:
 1. Your task is to create an Application named "Task Three" with the following components:
-   * An activity named **MainActivity** with Button
-   * An activity named **SecondActivity** with a TextView
+   * An activity named `MainActivity` with Button
+   * An activity named `SecondActivity` with a TextView
 
 2. The TextView should be center aligned (both vertically and horizontally) and the button should be at the bottom, but centrally aligned horizontally.
 
-3. On launching the **MainActivity** a Toast is displayed with the message "Application Started" 
+3. On launching the `MainActivity`a Toast is displayed with the message "Application Started" 
 
-4. On clicking the button in the **MainActivity** the user is taken to the **SecondActivity** with the TextView showing the text "Task 3 Complete" and a Snackbar is displayed with the message "SecondActivity"  
+4. On clicking the button in the `MainActivity`the user is taken to the `SecondActivity` with the TextView showing the text "Task 3 Complete" and a Snackbar is displayed with the message "SecondActivity"  
 
 ### Submission:
 Mail the github link of your project, along with screenshots of the running app, at appdev@iecsemanipal.com to complete the task.
