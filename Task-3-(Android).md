@@ -3,7 +3,7 @@
    * An activity named **MainActivity** with Button
    * An activity named **SecondActivity** with a TextView
 
-2. Both the TextView and Button should be center aligned (both vertically and horizontally)
+2. The TextView should be center aligned (both vertically and horizontally) and the button should be at the bottom, but centrally aligned horizontally.
 
 3. On launching the **MainActivity** a Toast is displayed with the message "Application Started" 
 
