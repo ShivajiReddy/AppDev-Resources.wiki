@@ -1,4 +1,4 @@
-###Linking Activities
+### Task 3:
 1. Your task is to create an Application named Task Three with the following components:
    * An activity named **MainActivity** with button
    * An activity named **SecondActivity** with a TextView
