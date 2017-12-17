@@ -14,7 +14,7 @@ Create a to-do list app with the following functionality
 * [Passing Data Between VCs](https://learnappmaking.com/pass-data-view-controllers-swift-how-to/ ) (Read only 'Passing Data Forward using Segues (A → B)' for this task, you can read the rest after this task is done and practice on your own)
 
 
-**DEADLINE:** 17th Dec, 2:00 PM
+**DEADLINE:** 18th Dec, 2:00 PM
 
 
 **Submission:**
