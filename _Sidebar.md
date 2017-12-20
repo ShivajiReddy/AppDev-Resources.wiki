@@ -12,3 +12,4 @@
 * [Linking Activities (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-3---Android)
 # Task 4
 * [To-do List app (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-4-iOS)
+* [Passing data between Activities (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-4-Android)
