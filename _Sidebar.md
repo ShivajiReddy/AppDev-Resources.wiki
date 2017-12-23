@@ -13,3 +13,5 @@
 # Task 4
 * [To-do List app (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-4-iOS)
 * [Handling User-Input (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-4-Android)
+# Task 5
+* [Introduction to CocoaPods (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-iOS)
