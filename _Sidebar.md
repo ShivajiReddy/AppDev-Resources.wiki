@@ -15,4 +15,4 @@
 * [Handling User-Input (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-4-Android)
 # Task 5
 * [Introduction to CocoaPods (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-iOS)
-*[Quiz App (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-(Android))
+* [Quiz App (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-(Android))
