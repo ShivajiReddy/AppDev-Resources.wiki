@@ -4,7 +4,7 @@
    * 5 Activities.
    * The first activity, the MainActivity.
    * Next three activities questions for the quiz.
-   * The last activity will a ResultActivity displaying the final score.
+   * The last activity will be the `ResultActivity` displaying the final score.
 2. The Main Activity is an introductory page, it has a "start" button, it goes to a new activity, beginning the quiz.
 3. The three subsequent activities following the MainActivity,will have a TextView and four-five buttons.
 4. The TextView displays the question and as for the buttons in the Activities, one will be a "Finish" button, the rest will be options for the question.
