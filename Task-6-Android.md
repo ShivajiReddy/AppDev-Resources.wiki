@@ -19,5 +19,3 @@ Mail screenshots of the app and the github link to appdev@iecsemanipal.com
 * [Fragments](https://developer.android.com/guide/components/fragments.html)
 * [Creating a Fragment](https://developer.android.com/training/basics/fragments/creating.html)
 * [Flexible UI's using Fragments](https://developer.android.com/training/basics/fragments/fragment-ui.html)
-
-### DEADLINE: 1st January, 2018, 6:00 PM.
