@@ -17,4 +17,4 @@
 * [Introduction to CocoaPods (iOS)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-iOS)
 * [Quiz App (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-(Android))
 # Task 6
-* [Working with Fragments] (https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-6-Android)
+* [Working with Fragments](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-6-Android)
