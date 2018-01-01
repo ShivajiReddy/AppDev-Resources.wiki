@@ -18,3 +18,5 @@
 * [Quiz App (Android)](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-5-(Android))
 # Task 6
 * [Working with Fragments](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-6-Android)
+# Task 7
+* [RecyclerViews Android](https://github.com/ShivajiReddy/AppDev-Resources/wiki/Task-7-Android)
