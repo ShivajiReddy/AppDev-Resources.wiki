@@ -8,9 +8,6 @@
 5. Make sure you align the attributes well and keep the aesthetics intact. Make the app presentable.
 6. Avoid redundancy of code, and follow proper naming conventions.
 
-### Submission:
-Mail the Github link of the repository, along with screenshots of the running app, at appdev@iecsemanipal.com to complete the task.
-
 ### Resources:
 1. [Switching Activities](https://developer.android.com/training/basics/firstapp/starting-activity.html)
 2. [EditText](https://developer.android.com/reference/android/widget/EditText.html)
