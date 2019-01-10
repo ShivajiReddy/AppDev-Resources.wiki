@@ -12,7 +12,4 @@ All of these folders and files should be committed to the repository. For this, 
 
 Refer to the [PDFs](https://github.com/ShivajiReddy/AppDev-Resources) provided to complete the task.
 
-### Submission:
-After completion, send a mail to appdev@iecsemanipal.com including
-1. A screenshot of the terminal/Git bash window to confirm completion of task. Showing the Git log is a must.
-2. The link of the created Github repository 
+For any doubts, PM your mentor.
