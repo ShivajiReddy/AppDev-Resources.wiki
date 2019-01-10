@@ -13,7 +13,3 @@
 
 
   
-
-## Submission:
-Mail the Github link of the repository, along with screenshots of the running app, at appdev@iecsemanipal.com to complete the task.
-
