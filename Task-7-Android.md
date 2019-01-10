@@ -12,5 +12,3 @@
 * [RecyclerView](https://developer.android.com/training/material/lists-cards.html)
 * [More on RecyclerView](https://www.androidhive.info/2016/01/android-working-with-recycler-view/)
 
-### Submission:
-Mail the Github repository link to appdev@iecsemanipal.com and notify one of the mentors.
