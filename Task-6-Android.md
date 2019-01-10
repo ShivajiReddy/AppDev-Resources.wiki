@@ -13,7 +13,6 @@ There will be a button which says "Continue" beneath the container.
 
 5. Follow proper naming conventions.
 
-Mail screenshots of the app and the github link to appdev@iecsemanipal.com
 
 ### Resources:
 * [Fragments](https://developer.android.com/guide/components/fragments.html)
