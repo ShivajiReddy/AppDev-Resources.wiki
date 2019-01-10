@@ -21,8 +21,7 @@ Use Java code to handle the button click event and for changing the text.
 
 * Should you face a problem later, PM your mentor or any of the other mentors.
 
-### Submission:
-Mail the github link of your project, along with screenshots of the running app, at appdev@iecsemanipal.com to complete the task.
+For doubts PM your mentor
 
 ### Resources:
 1. [Introduction to Activities](https://developer.android.com/guide/components/activities/index.html)
