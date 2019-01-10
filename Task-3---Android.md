@@ -9,9 +9,6 @@
 
 4. On clicking the button in the `MainActivity`the user is taken to the `SecondActivity` with the TextView showing the text "Task 3 Complete" and a Snackbar is displayed with the message "SecondActivity"  
 
-### Submission:
-Mail the github link of your project, along with screenshots of the running app, at appdev@iecsemanipal.com to complete the task.
-
 ### Resources:
 1. [Switching Activities](https://developer.android.com/training/basics/firstapp/starting-activity.html)
 2. [Toasts](https://developer.android.com/guide/topics/ui/notifiers/toasts.html)
