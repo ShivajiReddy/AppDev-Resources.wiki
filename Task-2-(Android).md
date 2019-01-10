@@ -21,8 +21,6 @@ Use Java code to handle the button click event and for changing the text.
 
 * Should you face a problem later, PM your mentor or any of the other mentors.
 
-For doubts PM your mentor
-
 ### Resources:
 1. [Introduction to Activities](https://developer.android.com/guide/components/activities/index.html)
 2. [Buttons](https://developer.android.com/guide/topics/ui/controls/button.html)
