@@ -12,5 +12,3 @@ Once you are done with the tutorial, **your task is to implement these concepts 
 
 **Submission:**
 * Upload the tutorial project to a GitHub repository. Update the version of your stone, paper, scissor app in your GitHub repository to the one containing auto layout. 
-* Mail the links of **both** the repositories to appdev@iecsemanipal.com. 
-* Subject of the mail should be yourname_iOS_task3
