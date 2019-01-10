@@ -7,7 +7,7 @@ There will be a button which says "Continue" beneath the container.
 
 3. A Fragment called FirstFragment, will be added dynamically to the container, when the Activity is created. This fragment should have a single TextView which is centered and it will have the text "Winter Dev Project", and be white in colour. The layout should have a dark background, which may not necessarily be black.
 
-4. When the Continue button is pressed, the FirstFragment will be replaced by another fragment called the SecondFragment. This fragment should consist of an image which should be centered. [Image Link](https://imgur.com/T8NWcSU)
+4. When the Continue button is pressed, the FirstFragment will be replaced by another fragment called the SecondFragment. This fragment should consist of an image which should be centered. [Image Link](https://m.imgur.com/r/space/950KYZv)
 
    Set a dark tint to this image and a light background color to the layout, it is alright if you leave the background color of the layout at its default color.
 
